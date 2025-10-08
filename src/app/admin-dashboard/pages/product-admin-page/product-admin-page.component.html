@@ -1,0 +1,12 @@
+@if (productResourse.isLoading()) {
+  <div class="flex justify-center items-center h-screen">
+    <span class="loading loading=spinner loading-lg"></span>
+  </div>
+  <h1>{{productId()}}</h1>
+}
+<!--  -->
+
+@if (productResourse.hasValue()) {
+  <product-details [product]="productResourse.value()" />
+}
+
